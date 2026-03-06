@@ -1,0 +1,436 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>⚡ SHADOW LEGION — Elite Gaming Clan</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Rajdhani:wght@400;600;700&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+</head>
+<body>
+
+  <!-- CUSTOM CURSOR -->
+  <div class="cursor"></div>
+  <div class="cursor-follower"></div>
+
+  <!-- PARTICLES BACKGROUND -->
+  <div id="particles"></div>
+
+  <!-- LOADING SCREEN -->
+  <div id="loader">
+    <div class="loader-content">
+      <div class="loader-logo">⚡</div>
+      <div class="loader-bar"><div class="loader-fill"></div></div>
+      <p>INITIALIZING...</p>
+    </div>
+  </div>
+
+  <!-- NAVIGATION -->
+  <nav id="navbar">
+    <div class="nav-container">
+      <div class="logo" data-aos="fade-right">
+        <span class="logo-icon">⚡</span>
+        <span class="logo-text">SHADOW<span class="accent">LEGION</span></span>
+      </div>
+      <ul class="nav-links">
+        <li><a href="#home" class="nav-link active">Home</a></li>
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#members" class="nav-link">Members</a></li>
+        <li><a href="#achievements" class="nav-link">Achievements</a></li>
+        <li><a href="#gallery" class="nav-link">Gallery</a></li>
+        <li><a href="#join" class="nav-link join-btn">Join Us</a></li>
+      </ul>
+      <div class="hamburger" id="hamburger">
+        <span></span><span></span><span></span>
+      </div>
+    </div>
+  </nav>
+
+  <!-- MOBILE MENU -->
+  <div class="mobile-menu" id="mobileMenu">
+    <ul>
+      <li><a href="#home" class="mobile-link">Home</a></li>
+      <li><a href="#about" class="mobile-link">About</a></li>
+      <li><a href="#members" class="mobile-link">Members</a></li>
+      <li><a href="#achievements" class="mobile-link">Achievements</a></li>
+      <li><a href="#gallery" class="mobile-link">Gallery</a></li>
+      <li><a href="#join" class="mobile-link">Join Us</a></li>
+    </ul>
+  </div>
+
+  <!-- HERO SECTION -->
+  <section id="home" class="hero">
+    <div class="hero-bg-effects">
+      <div class="floating-shape shape1"></div>
+      <div class="floating-shape shape2"></div>
+      <div class="floating-shape shape3"></div>
+      <div class="grid-overlay"></div>
+    </div>
+    <div class="hero-content">
+      <div class="glitch-wrapper">
+        <h1 class="glitch" data-text="SHADOW LEGION">SHADOW LEGION</h1>
+      </div>
+      <p class="hero-subtitle">
+        <span class="typewriter" id="typewriter"></span><span class="type-cursor">|</span>
+      </p>
+      <div class="hero-stats">
+        <div class="stat-box">
+          <span class="stat-number" data-target="150">0</span>
+          <span class="stat-label">MEMBERS</span>
+        </div>
+        <div class="stat-box">
+          <span class="stat-number" data-target="50">0</span>
+          <span class="stat-label">VICTORIES</span>
+        </div>
+        <div class="stat-box">
+          <span class="stat-number" data-target="3">0</span>
+          <span class="stat-label">YEARS</span>
+        </div>
+      </div>
+      <div class="hero-buttons">
+        <a href="https://discord.gg/YOUR-INVITE-LINK" target="_blank" class="btn btn-primary">
+          <i class="fab fa-discord"></i> Join Discord
+        </a>
+        <a href="#about" class="btn btn-secondary">
+          <i class="fas fa-info-circle"></i> Learn More
+        </a>
+      </div>
+    </div>
+    <div class="scroll-indicator">
+      <div class="mouse">
+        <div class="mouse-wheel"></div>
+      </div>
+      <p>Scroll Down</p>
+    </div>
+  </section>
+
+  <!-- ABOUT SECTION -->
+  <section id="about" class="section about">
+    <div class="section-header">
+      <h2 class="section-title reveal">ABOUT <span class="accent">US</span></h2>
+      <div class="title-line reveal"></div>
+    </div>
+    <div class="about-container">
+      <div class="about-card reveal-left">
+        <div class="card-glow"></div>
+        <div class="about-icon"><i class="fas fa-gamepad"></i></div>
+        <h3>Who We Are</h3>
+        <p>Shadow Legion is an elite gaming clan founded in 2021. We dominate across multiple games with strategy, skill, and teamwork. Our community is built on respect, loyalty, and the drive to be the best.</p>
+      </div>
+      <div class="about-card reveal-right">
+        <div class="card-glow"></div>
+        <div class="about-icon"><i class="fas fa-trophy"></i></div>
+        <h3>Our Mission</h3>
+        <p>To build the most skilled and united gaming community on Discord. We compete in tournaments, host events, and create lasting friendships through our shared passion for gaming.</p>
+      </div>
+      <div class="about-card reveal-left">
+        <div class="card-glow"></div>
+        <div class="about-icon"><i class="fas fa-shield-halved"></i></div>
+        <h3>Our Values</h3>
+        <p>Loyalty, Honor, Skill, Teamwork. These are the pillars of Shadow Legion. Every member embodies these values in every match, every conversation, and every challenge we face together.</p>
+      </div>
+      <div class="about-card reveal-right">
+        <div class="card-glow"></div>
+        <div class="about-icon"><i class="fas fa-globe"></i></div>
+        <h3>Games We Play</h3>
+        <p>Valorant, Fortnite, Minecraft, GTA V, CS2, Apex Legends, and more. Whatever the battlefield, Shadow Legion shows up ready to dominate.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- MEMBERS SECTION -->
+  <section id="members" class="section members">
+    <div class="section-header">
+      <h2 class="section-title reveal">OUR <span class="accent">WARRIORS</span></h2>
+      <div class="title-line reveal"></div>
+    </div>
+    <div class="members-grid">
+      <div class="member-card reveal" data-role="leader">
+        <div class="member-avatar">
+          <div class="avatar-ring"></div>
+          <div class="avatar-placeholder"><i class="fas fa-crown"></i></div>
+        </div>
+        <div class="member-info">
+          <h3 class="member-name">ShadowKing</h3>
+          <span class="member-role leader">👑 Founder & Leader</span>
+          <div class="member-badges">
+            <span class="badge"><i class="fas fa-star"></i></span>
+            <span class="badge"><i class="fas fa-medal"></i></span>
+            <span class="badge"><i class="fas fa-fire"></i></span>
+          </div>
+        </div>
+      </div>
+
+      <div class="member-card reveal" data-role="co-leader">
+        <div class="member-avatar">
+          <div class="avatar-ring"></div>
+          <div class="avatar-placeholder"><i class="fas fa-shield-halved"></i></div>
+        </div>
+        <div class="member-info">
+          <h3 class="member-name">NightBlade</h3>
+          <span class="member-role co-leader">⚔️ Co-Leader</span>
+          <div class="member-badges">
+            <span class="badge"><i class="fas fa-star"></i></span>
+            <span class="badge"><i class="fas fa-medal"></i></span>
+          </div>
+        </div>
+      </div>
+
+      <div class="member-card reveal" data-role="officer">
+        <div class="member-avatar">
+          <div class="avatar-ring"></div>
+          <div class="avatar-placeholder"><i class="fas fa-bolt"></i></div>
+        </div>
+        <div class="member-info">
+          <h3 class="member-name">StormBreaker</h3>
+          <span class="member-role officer">🔥 Officer</span>
+          <div class="member-badges">
+            <span class="badge"><i class="fas fa-fire"></i></span>
+          </div>
+        </div>
+      </div>
+
+      <div class="member-card reveal" data-role="officer">
+        <div class="member-avatar">
+          <div class="avatar-ring"></div>
+          <div class="avatar-placeholder"><i class="fas fa-crosshairs"></i></div>
+        </div>
+        <div class="member-info">
+          <h3 class="member-name">PhantomAce</h3>
+          <span class="member-role officer">🔥 Officer</span>
+          <div class="member-badges">
+            <span class="badge"><i class="fas fa-medal"></i></span>
+          </div>
+        </div>
+      </div>
+
+      <div class="member-card reveal" data-role="elite">
+        <div class="member-avatar">
+          <div class="avatar-ring"></div>
+          <div class="avatar-placeholder"><i class="fas fa-ghost"></i></div>
+        </div>
+        <div class="member-info">
+          <h3 class="member-name">GhostSniper</h3>
+          <span class="member-role elite">💎 Elite Member</span>
+          <div class="member-badges">
+            <span class="badge"><i class="fas fa-star"></i></span>
+          </div>
+        </div>
+      </div>
+
+      <div class="member-card reveal" data-role="elite">
+        <div class="member-avatar">
+          <div class="avatar-ring"></div>
+          <div class="avatar-placeholder"><i class="fas fa-skull"></i></div>
+        </div>
+        <div class="member-info">
+          <h3 class="member-name">DarkVenom</h3>
+          <span class="member-role elite">💎 Elite Member</span>
+          <div class="member-badges">
+            <span class="badge"><i class="fas fa-fire"></i></span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ACHIEVEMENTS SECTION -->
+  <section id="achievements" class="section achievements">
+    <div class="section-header">
+      <h2 class="section-title reveal">OUR <span class="accent">ACHIEVEMENTS</span></h2>
+      <div class="title-line reveal"></div>
+    </div>
+    <div class="timeline">
+      <div class="timeline-item reveal-left">
+        <div class="timeline-dot"></div>
+        <div class="timeline-content">
+          <div class="timeline-date">🏆 2024</div>
+          <h3>Tournament Champions</h3>
+          <p>Won the Regional Gaming Tournament with an undefeated streak of 15 matches.</p>
+        </div>
+      </div>
+      <div class="timeline-item reveal-right">
+        <div class="timeline-dot"></div>
+        <div class="timeline-content">
+          <div class="timeline-date">🎮 2023</div>
+          <h3>100+ Members Milestone</h3>
+          <p>Our clan grew to over 100 active members across multiple gaming platforms.</p>
+        </div>
+      </div>
+      <div class="timeline-item reveal-left">
+        <div class="timeline-dot"></div>
+        <div class="timeline-content">
+          <div class="timeline-date">⚔️ 2023</div>
+          <h3>Clan Wars Victory</h3>
+          <p>Dominated the inter-clan wars competition, defeating 20+ rival clans.</p>
+        </div>
+      </div>
+      <div class="timeline-item reveal-right">
+        <div class="timeline-dot"></div>
+        <div class="timeline-content">
+          <div class="timeline-date">🌟 2022</div>
+          <h3>Community Award</h3>
+          <p>Recognized as "Best Gaming Community" by the Discord server awards.</p>
+        </div>
+      </div>
+      <div class="timeline-item reveal-left">
+        <div class="timeline-dot"></div>
+        <div class="timeline-content">
+          <div class="timeline-date">🚀 2021</div>
+          <h3>Clan Founded</h3>
+          <p>Shadow Legion was born! Started with just 5 passionate gamers with a dream.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- GALLERY SECTION -->
+  <section id="gallery" class="section gallery">
+    <div class="section-header">
+      <h2 class="section-title reveal">WAR <span class="accent">GALLERY</span></h2>
+      <div class="title-line reveal"></div>
+    </div>
+    <div class="gallery-grid">
+      <div class="gallery-item reveal">
+        <div class="gallery-placeholder">
+          <i class="fas fa-image"></i>
+          <p>Tournament Win 🏆</p>
+        </div>
+      </div>
+      <div class="gallery-item large reveal">
+        <div class="gallery-placeholder">
+          <i class="fas fa-image"></i>
+          <p>Clan Group Photo 📸</p>
+        </div>
+      </div>
+      <div class="gallery-item reveal">
+        <div class="gallery-placeholder">
+          <i class="fas fa-image"></i>
+          <p>Epic Clutch Moment ⚡</p>
+        </div>
+      </div>
+      <div class="gallery-item reveal">
+        <div class="gallery-placeholder">
+          <i class="fas fa-image"></i>
+          <p>Clan Wars Victory ⚔️</p>
+        </div>
+      </div>
+      <div class="gallery-item large reveal">
+        <div class="gallery-placeholder">
+          <i class="fas fa-image"></i>
+          <p>Discord Event Night 🎉</p>
+        </div>
+      </div>
+      <div class="gallery-item reveal">
+        <div class="gallery-placeholder">
+          <i class="fas fa-image"></i>
+          <p>Team Strategy Session 🧠</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- DISCORD WIDGET SECTION -->
+  <section id="discord-widget" class="section discord">
+    <div class="section-header">
+      <h2 class="section-title reveal">OUR <span class="accent">SERVER</span></h2>
+      <div class="title-line reveal"></div>
+    </div>
+    <div class="discord-container reveal">
+      <div class="discord-info">
+        <div class="discord-icon"><i class="fab fa-discord"></i></div>
+        <h3>Join Our Discord Server</h3>
+        <p>Connect with 150+ members, participate in events, and become part of the Shadow Legion family!</p>
+        <div class="server-stats">
+          <div class="server-stat">
+            <span class="online-dot"></span>
+            <span>50+ Online Now</span>
+          </div>
+          <div class="server-stat">
+            <i class="fas fa-users"></i>
+            <span>150+ Members</span>
+          </div>
+        </div>
+        <a href="https://discord.gg/YOUR-INVITE-LINK" target="_blank" class="btn btn-discord">
+          <i class="fab fa-discord"></i> Join Server
+        </a>
+      </div>
+      <!-- You can embed actual Discord widget here -->
+      <div class="discord-preview">
+        <div class="preview-header">
+          <span class="online-dot"></span> SHADOW LEGION
+        </div>
+        <div class="preview-channels">
+          <div class="channel"><i class="fas fa-hashtag"></i> general</div>
+          <div class="channel"><i class="fas fa-hashtag"></i> announcements</div>
+          <div class="channel"><i class="fas fa-hashtag"></i> gaming-chat</div>
+          <div class="channel active"><i class="fas fa-hashtag"></i> clan-wars</div>
+          <div class="channel"><i class="fas fa-volume-high"></i> Voice Lobby</div>
+          <div class="channel"><i class="fas fa-volume-high"></i> Gaming Room 1</div>
+          <div class="channel"><i class="fas fa-volume-high"></i> Gaming Room 2</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- JOIN SECTION -->
+  <section id="join" class="section join">
+    <div class="section-header">
+      <h2 class="section-title reveal">JOIN <span class="accent">THE LEGION</span></h2>
+      <div class="title-line reveal"></div>
+    </div>
+    <div class="join-container reveal">
+      <div class="requirements">
+        <h3><i class="fas fa-clipboard-check"></i> Requirements</h3>
+        <ul class="req-list">
+          <li><i class="fas fa-check"></i> Must be 13+ years old</li>
+          <li><i class="fas fa-check"></i> Active on Discord</li>
+          <li><i class="fas fa-check"></i> Respectful to all members</li>
+          <li><i class="fas fa-check"></i> Participate in clan events</li>
+          <li><i class="fas fa-check"></i> Have a working microphone</li>
+          <li><i class="fas fa-check"></i> No toxicity or cheating</li>
+        </ul>
+      </div>
+      <div class="join-cta">
+        <div class="cta-glow"></div>
+        <h3>Ready to Join?</h3>
+        <p>Click the button below to join our Discord server and apply for membership!</p>
+        <a href="https://discord.gg/YOUR-INVITE-LINK" target="_blank" class="btn btn-join">
+          <i class="fab fa-discord"></i> JOIN NOW
+        </a>
+        <div class="social-links">
+          <a href="#" class="social-icon"><i class="fab fa-youtube"></i></a>
+          <a href="#" class="social-icon"><i class="fab fa-twitter"></i></a>
+          <a href="#" class="social-icon"><i class="fab fa-instagram"></i></a>
+          <a href="#" class="social-icon"><i class="fab fa-tiktok"></i></a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="footer-content">
+      <div class="footer-logo">
+        <span class="logo-icon">⚡</span>
+        <span>SHADOW<span class="accent">LEGION</span></span>
+      </div>
+      <p class="footer-text">© 2024 Shadow Legion. All rights reserved. Built with 💜 for the gaming community.</p>
+      <div class="footer-links">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#members">Members</a>
+        <a href="#join">Join</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- BACK TO TOP -->
+  <button id="backToTop" class="back-to-top">
+    <i class="fas fa-chevron-up"></i>
+  </button>
+
+  <script src="script.js"></script>
+</body>
+</html>
